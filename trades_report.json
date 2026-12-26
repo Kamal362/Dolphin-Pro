@@ -1,0 +1,665 @@
+{
+  "total_trades_opened": 68,
+  "trades": [
+    {
+      "ticket": 4823864313,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -2.1,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:53:47"
+    },
+    {
+      "ticket": 4823864089,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "SELL",
+      "volume": 0.005,
+      "profit": 1.71,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:53:55"
+    },
+    {
+      "ticket": 4823865302,
+      "symbol": "XAUUSD",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.99,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:54:57"
+    },
+    {
+      "ticket": 4823864180,
+      "symbol": "Step Index 2000",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.0,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:55:12"
+    },
+    {
+      "ticket": 4823865392,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "SELL",
+      "volume": 0.005,
+      "profit": -2.59,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:57:07"
+    },
+    {
+      "ticket": 4823864346,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -6.02,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:57:24"
+    },
+    {
+      "ticket": 4823866151,
+      "symbol": "GBPJPY",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.45,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 03:58:22"
+    },
+    {
+      "ticket": 4823867484,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "BUY",
+      "volume": 0.005,
+      "profit": 1.51,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:00:58"
+    },
+    {
+      "ticket": 4823864357,
+      "symbol": "Step Index 200",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.8,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:02:01"
+    },
+    {
+      "ticket": 4823867417,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 7.0,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:02:31"
+    },
+    {
+      "ticket": 4823870889,
+      "symbol": "Step Index 200",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -2.6,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:02:46"
+    },
+    {
+      "ticket": 4823871302,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -2.6,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:03:14"
+    },
+    {
+      "ticket": 4823871739,
+      "symbol": "XAUUSD",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -1.4,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:04:01"
+    },
+    {
+      "ticket": 4823867955,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 3.19,
+      "reason": "PullbackLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:04:08"
+    },
+    {
+      "ticket": 4823872249,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": 0.93,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:05:02"
+    },
+    {
+      "ticket": 4823866282,
+      "symbol": "Step Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 0.0,
+      "reason": "StaleTimeExit",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:05:33"
+    },
+    {
+      "ticket": 4823873511,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": -1.4,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:05:50"
+    },
+    {
+      "ticket": 4823871446,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "BUY",
+      "volume": 0.005,
+      "profit": 3.06,
+      "reason": "PullbackLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:06:32"
+    },
+    {
+      "ticket": 4823874055,
+      "symbol": "Step Index 2000",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.4,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:07:14"
+    },
+    {
+      "ticket": 4823870095,
+      "symbol": "GBPJPY",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": 0.2,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:09:13"
+    },
+    {
+      "ticket": 4823875486,
+      "symbol": "GBPJPY",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": 0.74,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:14:16"
+    },
+    {
+      "ticket": 4823874492,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 0.8,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:15:24"
+    },
+    {
+      "ticket": 4823878292,
+      "symbol": "GBPJPY",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.41,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:15:39"
+    },
+    {
+      "ticket": 4823873107,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 3.77,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 04:15:50"
+    },
+    {
+      "ticket": 4823873683,
+      "symbol": "Step Index 200",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 4.8,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:15:51"
+    },
+    {
+      "ticket": 4823879073,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.0,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:15:51"
+    },
+    {
+      "ticket": 4823879626,
+      "symbol": "Step Index 200",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -2.8,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:16:57"
+    },
+    {
+      "ticket": 4823872202,
+      "symbol": "EURGBP",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.03,
+      "reason": "StaleTimeExit",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:17:14"
+    },
+    {
+      "ticket": 4823880088,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 0.8,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:19:29"
+    },
+    {
+      "ticket": 4823879598,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -6.11,
+      "reason": "ServerSL",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 04:19:38"
+    },
+    {
+      "ticket": 4823880476,
+      "symbol": "Step Index 200",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.8,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:19:54"
+    },
+    {
+      "ticket": 4823879379,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "BUY",
+      "volume": 0.005,
+      "profit": -2.61,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:20:52"
+    },
+    {
+      "ticket": 4823879513,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": 0.91,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:22:21"
+    },
+    {
+      "ticket": 4823883135,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 0.8,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:24:26"
+    },
+    {
+      "ticket": 4823884683,
+      "symbol": "Step Index 200",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.8,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:24:37"
+    },
+    {
+      "ticket": 4823884060,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "SELL",
+      "volume": 0.005,
+      "profit": -2.4,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:26:51"
+    },
+    {
+      "ticket": 4823886003,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": -1.33,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:27:21"
+    },
+    {
+      "ticket": 4823882733,
+      "symbol": "EURGBP",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.01,
+      "reason": "StaleTimeExit",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:29:29"
+    },
+    {
+      "ticket": 4823887570,
+      "symbol": "XAUUSD",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -1.19,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:30:20"
+    },
+    {
+      "ticket": 4823887398,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 11.61,
+      "reason": "ServerTP",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:34:07"
+    },
+    {
+      "ticket": 4823888636,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "BUY",
+      "volume": 0.005,
+      "profit": -2.57,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 04:36:10"
+    },
+    {
+      "ticket": 4823885922,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 3.2,
+      "reason": "ServerTP",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 04:39:38"
+    },
+    {
+      "ticket": 4823882835,
+      "symbol": "GBPJPY",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": -0.43,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 05:17:27"
+    },
+    {
+      "ticket": 4824062074,
+      "symbol": "XAUUSD",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": -0.83,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:32:23"
+    },
+    {
+      "ticket": 4824061489,
+      "symbol": "Volatility 25 (1s) Index",
+      "type": "BUY",
+      "volume": 0.005,
+      "profit": 1.99,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:35:25"
+    },
+    {
+      "ticket": 4824061546,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 5.22,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:35:26"
+    },
+    {
+      "ticket": 4824061998,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.6,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:35:26"
+    },
+    {
+      "ticket": 4824062531,
+      "symbol": "Step Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 1.0,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:36:16"
+    },
+    {
+      "ticket": 4824065538,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -6.55,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:37:26"
+    },
+    {
+      "ticket": 4824065552,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 2.8,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:40:25"
+    },
+    {
+      "ticket": 4824061487,
+      "symbol": "EURGBP",
+      "type": "BUY",
+      "volume": 0.01,
+      "profit": -0.12,
+      "reason": "StaleTimeExit",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:41:41"
+    },
+    {
+      "ticket": 4824069503,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.0,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:41:56"
+    },
+    {
+      "ticket": 4824068321,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 1.02,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:42:45"
+    },
+    {
+      "ticket": 4824070448,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.0,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:42:46"
+    },
+    {
+      "ticket": 4824066328,
+      "symbol": "Step Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.0,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:43:38"
+    },
+    {
+      "ticket": 4824065625,
+      "symbol": "GBPJPY",
+      "type": "SELL",
+      "volume": 0.01,
+      "profit": -0.12,
+      "reason": "StaleTimeExit",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:45:44"
+    },
+    {
+      "ticket": 4824071063,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 2.0,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:46:04"
+    },
+    {
+      "ticket": 4824072980,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 2.1,
+      "reason": "ProfitFloorLock",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:46:05"
+    },
+    {
+      "ticket": 4824077019,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 1.4,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:46:25"
+    },
+    {
+      "ticket": 4824071090,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -6.57,
+      "reason": "ServerSL",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:46:35"
+    },
+    {
+      "ticket": 4824077046,
+      "symbol": "Step Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -2.0,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:47:00"
+    },
+    {
+      "ticket": 4824077258,
+      "symbol": "Step Index 2000",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": 3.2,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:48:51"
+    },
+    {
+      "ticket": 4824077694,
+      "symbol": "Step Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": 1.1,
+      "reason": "ProfitFloorLock",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:48:52"
+    },
+    {
+      "ticket": 4824080030,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "BUY",
+      "volume": 0.1,
+      "profit": -6.52,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:50:11"
+    },
+    {
+      "ticket": 4824079767,
+      "symbol": "Step Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -2.1,
+      "reason": "ServerSL",
+      "confidence": 1.0,
+      "closed_at": "2026-12-21 08:51:31"
+    },
+    {
+      "ticket": 4824081892,
+      "symbol": "Volatility 90 (1s) Index",
+      "type": "SELL",
+      "volume": 0.1,
+      "profit": -6.05,
+      "reason": "ServerSL",
+      "confidence": 0.94,
+      "closed_at": "2026-12-21 08:53:12"
+    }
+  ]
+}
